@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Clone</title>
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+
+.hero-section {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.1)),
+              url('xyz.jpg');
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+}
+
+
+.logo {
+  color: #e50914;
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
+.signin-btn {
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+
+.hero-content {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+/* Email input and button */
+.email-container {
+  margin-top: 20px;
+}
+
+.email-container input {
+  padding: 15px;
+  width: 350px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+.get-started {
+  padding: 15px 25px;
+  background-color: #e50914;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+
+
+  </style>
+</head>
+<body>
+  <div class="hero-section">
+    <div class="header">
+      <div class="logo">NETFLIX</div>
+      <button class="signin-btn">Sign In</button>
+    </div>
+
+    <div class="hero-content">
+      <h1>Unlimited movies, TV shows, and more</h1>
+      <p>Watch anywhere. Cancel anytime.</p>
+      <p>Ready to watch? Enter your email to create or restart your membership.</p>
+
+      <div class="email-container">
+        <input type="email" placeholder="Email address" style="background-color:black; color:white;">
+        <button class="get-started" >Get Started ></button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
